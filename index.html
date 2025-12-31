@@ -75,7 +75,9 @@
 
             // Clear previous QR code and URL
             qrContainer.innerHTML = '';
-            urlDisplay.innerHTML = `<a href="${text}" target="_blank">${text}</a>`;
+            urlDisplay.href = text;
+            urlDisplay.target = '_blank';
+            urlDisplay.textContent = text;  
 
             // Generate QR code
             const qr = qrcode(0, 'L');
